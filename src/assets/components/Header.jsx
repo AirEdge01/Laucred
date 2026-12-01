@@ -5,7 +5,7 @@ export default function Header() {
   const [open, setOpen] = useState(false)
 
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark sticky-top" style={{ background: '#0A1F3D' }}>
+    <nav className="navbar navbar-expand-lg navbar-dark fixed-top" style={{ background: '#0A1F3D' }}>
       <div className="container">
         <Link to="/" className="navbar-brand fw-bold" style={{ fontFamily: 'Newsreader, serif', fontSize: '1.5rem' }}>
           SAFRI

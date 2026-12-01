@@ -27,6 +27,7 @@ html {
 body {
   min-width: 320px;
   min-height: 100vh;
+  padding-top: 76px;
 }
 
 main {
@@ -122,6 +123,22 @@ h5 {
 
   .navbar-nav {
     align-items: flex-start !important;
+  }
+
+  .navbar.fixed-top {
+    min-height: 76px;
+  }
+
+  .navbar-toggler {
+    position: fixed;
+    top: 14px;
+    right: 1rem;
+    z-index: 1031;
+    border-color: rgba(255, 255, 255, 0.75);
+  }
+
+  .navbar-collapse {
+    margin-top: 8px;
   }
 }
 
