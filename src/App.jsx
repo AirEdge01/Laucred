@@ -34,7 +34,7 @@
 
 // export default App
 import { useEffect } from 'react'
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { HashRouter, Routes, Route, useLocation } from 'react-router-dom'
 import Header from './assets/components/Header'
 import Footer from './assets/components/Footer'
 import Home from './assets/pages/Home'
@@ -47,13 +47,19 @@ import Contact from './assets/pages/Contact'
 
 function ScrollTop() {
   const { pathname } = useLocation()
-  useEffect(() => window.scrollTo(0, 0), [pathname])
+
+  useEffect(() => {
+    window.requestAnimationFrame(() => {
+      window.scrollTo({ top: 0, left: 0, behavior: 'auto' })
+    })
+  }, [pathname])
+
   return null
 }
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <ScrollTop />
       <Header />
       <main>
@@ -68,6 +74,6 @@ export default function App() {
         </Routes>
       </main>
       <Footer />
-    </BrowserRouter>
+    </HashRouter>
   )
 }
