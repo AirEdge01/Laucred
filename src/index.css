@@ -1,0 +1,179 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #17243A;
+  background: #FFFFFF;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+main {
+  min-height: 55vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: Newsreader, Georgia, serif;
+  color: inherit;
+}
+
+.display-title {
+  max-width: 11ch;
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  line-height: 0.95;
+}
+
+.btn-gold {
+  border: 1px solid #C8A04A;
+  background: #C8A04A;
+  color: #0A1F3D;
+  font-weight: 700;
+}
+
+.btn-gold:hover,
+.btn-gold:focus {
+  border-color: #D2AF5D;
+  background: #D2AF5D;
+  color: #0A1F3D;
+}
+
+.btn-outline-light-x {
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+.btn-outline-light-x:hover,
+.btn-outline-light-x:focus {
+  border-color: #FFFFFF;
+  background: #FFFFFF;
+  color: #0A1F3D;
+}
+
+.nav-link.active {
+  color: #C8A04A !important;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link:focus {
+  color: #FFE39A;
+}
+
+.navbar-dark .navbar-nav .nav-link.active {
+  color: #FFD76A !important;
+}
+
+.ledger {
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  background: #F7F3E8;
+  color: #17243A;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+}
+
+.row-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #D6DCCF;
+}
+
+.row-line.total {
+  border-bottom: 0;
+  font-weight: 700;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    padding: 0.75rem 0 0.5rem;
+  }
+
+  .navbar-nav {
+    align-items: flex-start !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  body {
+    font-size: 1.125rem;
+  }
+
+  p,
+  li,
+  label,
+  input,
+  textarea,
+  select,
+  .badge,
+  .small,
+  .text-secondary {
+    font-size: 1.05rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+
+  h3 {
+    font-size: 1.75rem;
+  }
+
+  h4,
+  h5 {
+    font-size: 1.35rem;
+  }
+
+  .fs-5 {
+    font-size: 1.2rem !important;
+  }
+
+  .nav-link,
+  .navbar-brand,
+  .btn,
+  .form-control,
+  .form-select,
+  footer a,
+  footer strong {
+    font-size: 1.05rem;
+  }
+
+  .display-title {
+    font-size: 3.25rem;
+  }
+
+  .row-line,
+  .ledger {
+    font-size: 1.05rem;
+  }
+}
